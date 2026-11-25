@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Yongwoo%20Choi&fontSize=42&fontAlignY=38&desc=Product%20Builder%20%C2%B7%20AI%20Prototyper&descAlignY=62&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Yongwoo%20Choi&fontSize=42&fontAlignY=38&desc=AI%20Native%20Builder%20%C2%B7%20Product%20Orchestrator&descAlignY=62&descSize=18)
 
 <br/>
 
@@ -63,10 +63,11 @@
 
 | Area | Focus |
 |---|---|
-| Product Building | Service planning, user flow design, and MVP fast launching |
-| AI Prototyping | Fast E2E prototyping with generative AI tools (Cursor, Claude) |
-| Growth & Marketing | Conversion rate (CTR / CTA) optimization and funnel strategy |
-| Mobile & Web | Android app launching & Next.js/FastAPI full-stack prototyping |
+| AI Orchestration | Directing multiple AI agents (Claude, ChatGPT/Codex, Gemini, Antigravity) to design, build, and ship products |
+| Workflow & QA | Prompt engineering, workflow validation, debugging and QA passes before release |
+| Product Building | Service planning, user flow design, and fast MVP launching |
+| Growth & Marketing | Content·SNS marketing, conversion (CTR / CTA) optimization and funnel strategy |
+| Delivery | Web & app delivery through AI-assisted builds (Next.js, FastAPI, Android) |
 | Collaboration | Project coordination using GitHub, Notion, Discord, and Slack |
 
 <br/>
@@ -77,20 +78,24 @@
 
 ### 📚 My Tech Stacks 📚
 
-#### AI & Prototyping
+#### 🤖 AI Agents & Orchestration
 
-<img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/Claude-D97706?style=flat-square&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChatGPT%20(Codex)-74aa9c?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Antigravity-1A73E8?style=flat-square&logo=google&logoColor=white"/>
 <img src="https://img.shields.io/badge/Prompt%20Engineering-4B32C3?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Workflow%20QA-2E7D32?style=flat-square&logo=checkmarx&logoColor=white"/>
 
 <br/><br/>
 
-#### Core Frameworks & Tools
+#### 🧩 Platforms & Collaboration
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,supabase,postgres,sqlite,nextjs,react,tailwind,ts,js,androidstudio,kotlin,git,github,docker,notion,discord&perline=9" />
-</a>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"/>
+<img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white"/>
 
 <br/><br/>
 
